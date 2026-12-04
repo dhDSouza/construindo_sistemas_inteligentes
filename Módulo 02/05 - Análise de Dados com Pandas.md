@@ -40,7 +40,19 @@ Cada linha do nosso arquivo representa um registro de venda de um produto. Um pr
 
 # 2. Preparando o Ambiente
 
-Em um ambiente local com Python, execute no terminal:
+Crie um ambiente virtual com Python, execute no terminal:
+
+```bash
+python -m venv .venv
+```
+
+Após isso, precisamos ativar o ambiente criado, execute no terminal:
+
+```bash
+source .venv/Scripts/activate
+```
+
+No ambiente local criado com Python, execute no terminal:
 
 ```bash
 python -m pip install pandas
